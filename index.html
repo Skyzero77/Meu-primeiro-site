@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu site de teste</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      color: #243447;
+      text-align: center;
+      padding: 60px 20px;
+      transition: background-color 0.4s ease;
+    }
+
+    main {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 32px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px #0000001a;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }   
+    button:focus-visible {
+  outline: 3px solid #0f172a;
+  outline-offset: 3px;
+}
+    
+
+       a {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 14px;
+      background: #2563eb;
+      color: white;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      background: #1d4ed8;
+      text-decoration: underline;
+    }
+         footer {
+      margin-top: 20px;
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    img {
+      border-radius: 12px;
+      box-shadow: 0 4px 10px #00000025;
+      max-width: 100%;
+      height: auto;
+    }
+    
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Meu primeiro site de teste</h1>
+       <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=600" alt="Planta verde" width="280">
+    <p>Estou aprendendo a criar páginas para a internet.</p>
+
+  <button id="botao">Ativar modo azul</button>
+    <p id="mensagem" aria-live="polite"></p>
+
+    <h2>Sobre este site</h2>
+    <p>Este é meu primeiro projeto. Estou aprendendo a criar páginas na internet!</p>
+    <p>Quer aprender mais? <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development">Acesse a MDN</a>.</p>
+  </main>
+    <footer>Criado por mim com HTML, CSS e JavaScript.</footer>
+<script>
+    const botao = document.querySelector("#botao");
+    const mensagem = document.querySelector("#mensagem");
+
+    let ativado = false;
+
+botao.addEventListener("click", function () {
+  ativado = !ativado;
+  mensagem.textContent = ativado
+    ? "Modo azul ativado!"
+    : "Visual original restaurado.";
+  botao.textContent = ativado ? "Voltar ao normal" : "Ativar modo azul";
+  document.body.style.backgroundColor = ativado ? "#1e3a8a" : "#f0f4f8";
+  document.querySelector("footer").style.color = ativado ? "#ffffff" : "#64748b";
+});
+  </script>
+</body>
+</html>
